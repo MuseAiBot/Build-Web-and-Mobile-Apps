@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # web2app.studio by www.fedpromptly.org
 
 <img width="2560" height="1440" alt="30_native_sdk_before_after" src="https://github.com/user-attachments/assets/44193b3e-f432-482c-a8ea-8d215a13fc73" />
