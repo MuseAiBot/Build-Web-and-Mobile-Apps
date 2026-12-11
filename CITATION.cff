@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Build-Web-and-Mobile-Apps, please cite it as below."
+type: software
+title: Build-Web-and-Mobile-Apps
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "web2app.studio - turn a live website URL into a launch-ready app shell for Android, iOS, Windows, macOS, Li..."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Build-Web-and-Mobile-Apps"
+url: "https://museaibot.github.io/Build-Web-and-Mobile-Apps/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
