@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Build-Web-and-Mobile-Apps&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Build-Web-and-Mobile-Apps banner" />
+
 # Build-Web-and-Mobile-Apps
 
 ![Build Web And Mobile Apps](assets/hero.svg)
@@ -109,7 +109,7 @@ scripts/test.mjs            Repository smoke tests
 
 <img width="2560" height="1440" alt="17_github_actions_builds" src="https://github.com/user-attachments/assets/7627e47e-1256-4d5d-afdc-d5b4fa44d733" />
 
-# web2apk — turn a website into an installable Android APK 
+# web2apk — turn a website into an installable Android APK
 
 <a href='https://ko-fi.com/YOUR_USERNAME' target='_blank'>
     <img height='36' style='border:0px;height:36px;' src='https://ko-fi.com/img/githubbutton_sm.svg' border='0' alt='Buy Me a Coffee at ko-fi.com' />
